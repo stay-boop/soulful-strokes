@@ -24,7 +24,7 @@ This repo is the project's website.
 
 | Product | What you get | Price |
 | --- | --- | --- |
-| Painting tote bag | printed cotton tote with a ready outline, plus goodies (marker, 3D glue) | ₹259 |
+| Painting tote bag | printed cotton tote with a ready outline, plus goodies (markers) | ₹259 |
 | Painting keychain kit | keychain, paint, brush | ₹85 |
 
 ## Team
